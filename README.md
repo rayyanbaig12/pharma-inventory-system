@@ -1,4 +1,16 @@
-# Pharma SaaS Admin
+# Enterprise Pharmaceutical Inventory System 💊🛡️
+
+A production-ready, multi-tenant software ledger constructed to manage pharmaceutical stocks, strict expiration tracing loops, and store procurement records.
+
+## 🛠️ Tech Stack & Database Schema
+- **Runtime Environment:** Node.js (Fully typed via TypeScript architectures).
+- **Data Modeling Layer:** Prisma ORM connecting seamlessly to relational storage blocks.
+- **Primary Database Engine:** MySQL Cluster running multi-tenant isolation contexts (`tenant_id`).
+
+## ⚙️ Features
+- **Strict Multi-Tenant Isolation:** Dynamic row-level query filtering preventing cross-tenant leaks.
+- **Automated Expiry Tracing Loops:** System logs flagging near-expiry medicine batches automatically.
+- **Role-Based Access Control (RBAC):** High-security boundary rules separating store managers from audit staff.
 
 Next.js TypeScript frontend plus the existing Express backend for a pharmacy
 inventory/admin SaaS console.
